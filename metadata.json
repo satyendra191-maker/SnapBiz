@@ -1,0 +1,8 @@
+
+{
+  "name": "SnapBiz Card Scanner",
+  "description": "A high-performance business card and brochure scanner using Gemini AI to extract contact information directly to your local storage and Excel.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
